@@ -1,6 +1,6 @@
 ---
 name: sigmaos-terminal-themes-maintenance
-description: Maintain SigmaOS-terminal-themes (system): Terminal themes component for SigmaOS
+description: "Maintain SigmaOS-terminal-themes (system): Terminal themes component for SigmaOS"
 ---
 
 # SigmaOS-terminal-themes Maintenance & Parity Skill
