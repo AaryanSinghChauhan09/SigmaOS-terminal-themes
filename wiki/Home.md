@@ -4,7 +4,7 @@ Terminal themes component for SigmaOS
 
 ## Overview
 
-`SigmaOS-terminal-themes` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-terminal-themes` — terminal color theme parser/editor. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
