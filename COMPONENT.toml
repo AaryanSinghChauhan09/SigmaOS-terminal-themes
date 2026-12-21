@@ -3,7 +3,7 @@ name = "SigmaOS-terminal-themes"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Terminal themes component for SigmaOS"
+description = "terminal color theme parser/editor"
 upstream = []
 
 [contract]
