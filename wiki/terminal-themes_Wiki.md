@@ -1,6 +1,6 @@
 # SigmaOS-terminal-themes Component Wiki
 
-Terminal themes component for SigmaOS
+terminal color theme parser/editor
 
 ## Component contract
 
