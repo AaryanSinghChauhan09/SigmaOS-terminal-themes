@@ -4,7 +4,7 @@ terminal color theme parser/editor
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-terminal-themes`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
