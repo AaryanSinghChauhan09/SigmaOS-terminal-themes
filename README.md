@@ -1,6 +1,6 @@
 # SigmaOS-terminal-themes
 
-- **Description:** Terminal themes component for SigmaOS
+- **Description:** terminal color theme parser/editor
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~333 non-empty LOC
 - **Tests:** `tests/` present

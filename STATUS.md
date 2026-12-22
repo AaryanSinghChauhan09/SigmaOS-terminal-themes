@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Terminal themes component for SigmaOS
+- **Description:** terminal color theme parser/editor
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-terminal-themes` · Version `0.1.0` · Kind `theme_engine` · Category `Desktop/UI`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
